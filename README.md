@@ -4,6 +4,8 @@ A fast, clean task board. Add a task, drag it between **To Do**, **Doing** and *
 
 Built with **Next.js 14 (App Router), React, TypeScript and Tailwind CSS**.
 
+🔗 **Live demo:** https://task-board-one-mauve.vercel.app/
+
 ## Features
 
 - Add, edit and delete tasks (title, notes, priority, column)
@@ -41,3 +43,9 @@ npm run start
 ## Deploy
 
 Static only — no backend, no API routes, no database, no env vars. Deploy by importing the repo in Vercel with the defaults (`next build`).
+
+---
+
+Built by [Shifat Hossain](https://github.com/Shifourt) ·
+[Portfolio](https://shifathossain.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/shifathere/)
